@@ -1,0 +1,60 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.;
+}
+.recipe-card {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 30px;
+}
+
+.recipe-card h1 {
+  font-size: 2rem;
+  color: #d35400;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.recipe-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.recipe-card h2 {
+  font-size: 1.4rem;
+  color: #27ae60;
+  margin-top: 25px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+}
+
+.ingredients ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+.ingredients li {
+  margin-bottom: 8px;
+}
+
+
+.steps li {
+  margin-bottom: 12px;
+}
+
+
+.note {
+  background: #fef5e7;
+  border-left: 4px solid #f39c12;
+  padding: 10px;
+  margin-top: 20px;
+  font-style: italic;
+}
